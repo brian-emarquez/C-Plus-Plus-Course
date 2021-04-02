@@ -1,17 +1,17 @@
 {
   "format": 1,
   "restore": {
-    "C:\\Users\\brian\\source\\repos\\BrianMarquez3\\C-Plus-Plus-Course\\PrimeraAplicacion\\PrimeraAplicacion.csproj": {}
+    "C:\\Users\\brian\\Source\\Repos\\BrianMarquez3\\C-Plus-Plus-Course\\PrimeraAplicacionC#\\PrimeraAplicacion.csproj": {}
   },
   "projects": {
-    "C:\\Users\\brian\\source\\repos\\BrianMarquez3\\C-Plus-Plus-Course\\PrimeraAplicacion\\PrimeraAplicacion.csproj": {
+    "C:\\Users\\brian\\Source\\Repos\\BrianMarquez3\\C-Plus-Plus-Course\\PrimeraAplicacionC#\\PrimeraAplicacion.csproj": {
       "version": "1.0.0",
       "restore": {
-        "projectUniqueName": "C:\\Users\\brian\\source\\repos\\BrianMarquez3\\C-Plus-Plus-Course\\PrimeraAplicacion\\PrimeraAplicacion.csproj",
+        "projectUniqueName": "C:\\Users\\brian\\Source\\Repos\\BrianMarquez3\\C-Plus-Plus-Course\\PrimeraAplicacionC#\\PrimeraAplicacion.csproj",
         "projectName": "PrimeraAplicacion",
-        "projectPath": "C:\\Users\\brian\\source\\repos\\BrianMarquez3\\C-Plus-Plus-Course\\PrimeraAplicacion\\PrimeraAplicacion.csproj",
+        "projectPath": "C:\\Users\\brian\\Source\\Repos\\BrianMarquez3\\C-Plus-Plus-Course\\PrimeraAplicacionC#\\PrimeraAplicacion.csproj",
         "packagesPath": "C:\\Users\\brian\\.nuget\\packages\\",
-        "outputPath": "C:\\Users\\brian\\source\\repos\\BrianMarquez3\\C-Plus-Plus-Course\\PrimeraAplicacion\\obj\\",
+        "outputPath": "C:\\Users\\brian\\Source\\Repos\\BrianMarquez3\\C-Plus-Plus-Course\\PrimeraAplicacionC#\\obj\\",
         "projectStyle": "PackageReference",
         "fallbackFolders": [
           "C:\\Program Files (x86)\\Microsoft Visual Studio\\Shared\\NuGetPackages",
