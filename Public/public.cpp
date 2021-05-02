@@ -1,6 +1,7 @@
 // Public
 
 #include<iostream>
+#include<stdio.h>
 #include "PublicHeader.h"
 
 using namespace std;
@@ -14,5 +15,7 @@ int main()
 
     cout << "Radius is: " << obj.radius << "\n";
     cout << "Area is: " << obj.compute_area();
+    system("pause");
     return 0;
+
 }
