@@ -1,2 +1,0 @@
-C:\Users\brian\source\repos\BrianMarquez3\C-Plus-Plus-Course\Ordenamientos  - Metodo Burbuja Recursivo\Debug\Ordenamientos  - Metodo Burbuja Recursivo.exe
-C:\Users\brian\source\repos\BrianMarquez3\C-Plus-Plus-Course\Ordenamientos  - Metodo Burbuja Recursivo\Debug\Ordenamientos  - Metodo Burbuja Recursivo.pdb

@@ -1,7 +1,7 @@
 ### Cambiar el Estadar C++
 
   Visual Studio tiene soporte para los estandares C++ 14 y C++ 17 pero al crear un proyecto estos 
-  no est·n habilitados por defecto, por lo que se hace necesario activar esta caracterÌstica para que la misma pueda ser reconocida por el IDE.
+  no est√°n habilitados por defecto, por lo que se hace necesario activar esta caracter√≠stica para que la misma pueda ser reconocida por el IDE.
 
   <table align="center">
   <tr>

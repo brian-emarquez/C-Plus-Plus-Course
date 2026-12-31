@@ -1,4 +1,4 @@
-###  Ordenamiento por Selección
+###  Ordenamiento por SelecciÃ³n
 
 - Busc el minimo lemnto de la lista
 - intercambiar con el primer elemento

@@ -8,8 +8,8 @@ guardando otra variable
 
 ## Microsoft - Punteros (C++)
 
-Un puntero es una variable que almacena la direcci髇 de memoria de un objeto . Los punteros se usan ampliamente en C y C++ para tres prop髎itos principales:
+Un puntero es una variable que almacena la direcci贸n de memoria de un objeto . Los punteros se usan ampliamente en C y C++ para tres prop贸sitos principales:
 
-- para asignar nuevos objetos en el mont髇,
+- para asignar nuevos objetos en el mont贸n,
 - para pasar funciones a otras funciones
-- para recorrer en iteraci髇 los elementos de matrices u otras estructuras de datos.
+- para recorrer en iteraci贸n los elementos de matrices u otras estructuras de datos.

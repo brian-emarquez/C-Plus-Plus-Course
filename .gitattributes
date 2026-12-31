@@ -1,0 +1,12 @@
+# Finales de línea normalizados en el repositorio
+* text=auto
+
+*.sln     text eol=crlf
+*.vcxproj text eol=crlf
+*.filters text eol=crlf
+
+*.png binary
+*.jpg binary
+*.gif binary
+*.psd binary
+*.rar binary

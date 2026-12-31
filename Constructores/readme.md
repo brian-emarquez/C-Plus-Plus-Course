@@ -4,12 +4,12 @@
 class FooClass
 {
 	public:
-	FooClass(/*Par·metros de entrada opcionales */); //Constructor
+	FooClass(/*Par√°metros de entrada opcionales */); //Constructor
 };
 
 FooClass::FooClass()
 {
-	//LÌneas de cÛdigo del constructor
+	//L√≠neas de c√≥digo del constructor
 }
 ```
 

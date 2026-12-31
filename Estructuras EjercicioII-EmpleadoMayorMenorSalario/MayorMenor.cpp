@@ -26,7 +26,8 @@ int main() {
 
 	for (int i = 0; i < n_empelados; i++) {
 		cout << i+1<<"Digite su numero: ";
-		cin.getline(emp[i].nombre, 20, "\n");
+		cin.ignore(10000, '\n'); // descarta el salto de linea pendiente
+		cin.getline(emp[i].nombre, 20, '\n');
 		cout << i+1 <<". Digite su salario:";
 		cin >> emp[i].salario;
 

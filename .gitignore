@@ -1,3 +1,35 @@
-.vs/*
+# Visual Studio
+.vs/
+*.user
+*.suo
+*.sdf
+*.opensdf
+ipch/
 
-.fake
+# Carpetas de compilación
+/build/
+[Dd]ebug/
+[Rr]elease/
+x64/
+
+# Binarios y archivos intermedios
+*.exe
+*.dll
+*.lib
+*.o
+*.obj
+*.pdb
+*.ilk
+*.idb
+*.ipdb
+*.iobj
+*.ipch
+*.pch
+*.tlog
+*.recipe
+*.lastbuildstate
+
+# Sistema operativo
+.DS_Store
+Thumbs.db
+desktop.ini

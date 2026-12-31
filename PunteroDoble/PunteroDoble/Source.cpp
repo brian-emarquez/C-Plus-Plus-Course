@@ -26,7 +26,6 @@ int main() {
 	*t = &y;
 
 	w = &t;
-	**w = &t;
 	
 	cout << "***********************\n" << endl;
 	cout << "Doble puntero de **t es: "<< **t << endl;

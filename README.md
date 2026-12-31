@@ -1,735 +1,310 @@
- 
-<h2 align="center">Learn C++ Object Oriented Programming - 0 to Hero 🦸‍♂️ </h2>
+<div align="center">
 
-<p align="center">
-  
-   </a>
-    <img src="https://img.shields.io/github/languages/top/BrianMarquez3/C-Plus-Plus-Course?color=red">
-  </a>
-  <a href="https://github.com/brian-emarquez/C-Plus-Plus-Course/stargazers">
-    <img src="https://img.shields.io/github/stars/BrianMarquez3/C-Plus-Plus-Course.svg?style=flat" alt="Stars">
-  </a>
-  <a href="https://github.com/brian-emarquez/C-Plus-Plus-Course/network">
-    <img src="https://img.shields.io/github/forks/BrianMarquez3/C-Plus-Plus-Course.svg?style=flat" alt="Forks">
-  </a>
-    <img src="https://img.shields.io/github/v/tag/BrianMarquez3/C-Plus-Plus-Course?color=gren&label=Version&logo=c++">
-  </a>
-  </a>
-    <img src="https://img.shields.io/github/languages/code-size/BrianMarquez3/C-Plus-Plus-Course">
-  </a>
-  </a>
-    <img src="https://img.shields.io/github/downloads/BrianMarquez3/C-Plus-Plus-Course/total?color=violet">
-  </a>
-   </a>
-   <a href="https://github.com/brian-emarquez/C-Plus-Plus-Course/network">
-    <img src="https://img.shields.io/badge/Plataform-Windows-blue">
-  </a><br>
- 
-  <img src="https://img.shields.io/github/last-commit/BrianMarquez3/C-Plus-Plus-Course?color=darkblue&style=for-the-badge">
-  <img src="https://img.shields.io/github/languages/count/BrianMarquez3/C-Plus-Plus-Course?style=for-the-badge">
-  </a>
-</p>
-  
-<table align="center">
-  <tr>
-    <td align="center" style="padding=0;width=50%;">
-      <img align="center" style="padding=0;" src="./images/logoban.gif" />
-      <h4> Paradigma: Multiparadigma: Programación Estructurada, imperativo, programación genérica </h4>
-    </td>
-  </tr>
-</table>
-   
-   
-Es un lenguaje de programación diseñado en 1979 por Bjarne Stroustrup. La intención de su creación fue extender al lenguaje de programación C mecanismos que permiten la manipulación de objetos. En ese sentido, desde el punto de vista de los lenguajes orientados a objetos, el C++ es un lenguaje híbrido.  [Wikipedia](https://https://es.wikipedia.org/wiki/C%2B%2B)
+# Curso de C++
 
-## Tabla de contenidos
+**De cero a programación orientada a objetos, con ejemplos cortos en español**
 
-| Numeration   | Check  |    Topic      |   Quantization   |    Edit Gitpot    |    Downloads    |  link  |
-| ------------ |--------|-------------- |----------------- |------------------ |---------------- |-------- |
-|  A     |:heavy_check_mark: | [Bjarne Stroustrup](#bjarne-stroustrup)   | <img src="https://media.giphy.com/media/StdESh75dRFjhQNemF/giphy.gif" width="25px">   | 💻 | 💾 | [ ⬅️ Atras](https://github.com/brian-emarquez)| 
-|  B     |:heavy_check_mark: | [Caracteristicas](#caracteristicas)   | <img src="https://media.giphy.com/media/StdESh75dRFjhQNemF/giphy.gif" width="25px">     | 💻 | 💾 |[ ⬅️ Atras](https://github.com/brian-emarquez) | 
-|  C     |:heavy_check_mark: | [Ejemplo](#ejemplo)   | <img src="https://media.giphy.com/media/StdESh75dRFjhQNemF/giphy.gif" width="25px">     | 💻 | 💾 | [ ⬅️ Atras](https://github.com/brian-emarquez) | 
-|  D     |:heavy_check_mark: | [Tipo de datos](#tipo-de-datos)   | <img src="https://media.giphy.com/media/StdESh75dRFjhQNemF/giphy.gif" width="25px">     | 💻 | 💾 | [ ⬅️ Atras](https://github.com/brian-emarquez) | 
-|  E     |:heavy_check_mark: | [Instalacion en Visual Studio Code](#instalacion-en-Visual-Studio-Code)   | <img src="https://media.giphy.com/media/StdESh75dRFjhQNemF/giphy.gif" width="25px">   | 💻 | 💾 |[ ⬅️ Atras](https://github.com/brian-emarquez) | 
-|  F     |:heavy_check_mark: | [Instalacion en Visual Studio](#Instalacion-en-Visual-Studio-Code)   | <img src="https://media.giphy.com/media/StdESh75dRFjhQNemF/giphy.gif" width="25px">    | 💻 | 💾 | [ ⬅️ Atras](https://github.com/brian-emarquez) | 
-|  G     |:heavy_check_mark: | [Instalacion en Visual Studio C++/CLR](#Instalacion-en-Visual-Studio-C++/CLR)  | <img src="https://media.giphy.com/media/StdESh75dRFjhQNemF/giphy.gif" width="25px">    | 💻 | 💾 | [ ⬅️ Atras](https://github.com/brian-emarquez) | 
-|001-004 |:heavy_check_mark: | [Introduccion y Entrada Salida](#Introduccion-y-Entrada-Salida)   | <img src="https://media.giphy.com/media/StdESh75dRFjhQNemF/giphy.gif" width="25px">    | 💻 | 💾 | [ ⬅️ Atras](https://github.com/brian-emarquez) | 
-|005-009 |:heavy_check_mark: | [Expresiones y Operadores](#Expresiones-y-Operadores)   | <img src="https://media.giphy.com/media/StdESh75dRFjhQNemF/giphy.gif" width="25px">    | 💻 | 💾 | [ ⬅️ Atras](https://github.com/brian-emarquez) |         
-|010-011 |:heavy_check_mark: | [Condicionales](#Condicionales)   | <img src="https://media.giphy.com/media/StdESh75dRFjhQNemF/giphy.gif" width="25px">     | 💻 | 💾 | [ ⬅️ Atras](https://github.com/brian-emarquez) |
-|012-014 |:heavy_check_mark: | [Bucles o Ciclos](#Bucles-o-Ciclos)   | <img src="https://media.giphy.com/media/StdESh75dRFjhQNemF/giphy.gif" width="25px">    | 💻 | 💾 | [ ⬅️ Atras](https://github.com/brian-emarquez) |
-|015-019 |:heavy_check_mark: | [Arreglos](#Arreglos)   | <img src="https://media.giphy.com/media/StdESh75dRFjhQNemF/giphy.gif" width="25px">     | 💻 | 💾 | [ ⬅️ Atras](https://github.com/brian-emarquez) |
-|020-022 |:heavy_check_mark: | [Matrices o Tablas](#Matrices-o-Tablas)   | <img src="https://media.giphy.com/media/StdESh75dRFjhQNemF/giphy.gif" width="25px">    | 💻 | 💾 | [ ⬅️ Atras](https://github.com/brian-emarquez) |       
-|022-029 |:heavy_check_mark: | [Cadenas](#Cadenas)   | <img src="https://media.giphy.com/media/StdESh75dRFjhQNemF/giphy.gif" width="25px">    | 💻 | 💾 | [ ⬅️ Atras](https://github.com/brian-emarquez) |      
-|030-035 |:heavy_check_mark: | [Funciones Predeterminadas](#Funciones-Predeterminadas)   | <img src="https://media.giphy.com/media/StdESh75dRFjhQNemF/giphy.gif" width="25px">     | 💻 | 💾 | [ ⬅️ Atras](https://github.com/brian-emarquez) |   
-|036-037 |:heavy_check_mark: | [Constructores ](#Constructores)   | <img src="https://media.giphy.com/media/StdESh75dRFjhQNemF/giphy.gif" width="25px">     | 💻 | 💾 | [ ⬅️ Atras](https://github.com/brian-emarquez) |
-|008-040 |:heavy_check_mark: | [Modificadores de Acceso ](#Modificadores-de-Acceso)   | <img src="https://media.giphy.com/media/StdESh75dRFjhQNemF/giphy.gif" width="25px">     | 💻 | 💾 | [ ⬅️ Atras](https://github.com/brian-emarquez) |
+[![CI](https://github.com/brian-emarquez/C-Plus-Plus-Course/actions/workflows/c-cpp.yml/badge.svg)](https://github.com/brian-emarquez/C-Plus-Plus-Course/actions/workflows/c-cpp.yml)
+[![Licencia: MIT](https://img.shields.io/badge/licencia-MIT-blue.svg)](LICENSE)
+![Plataforma: Windows](https://img.shields.io/badge/plataforma-Windows-blue)
+[![Estrellas](https://img.shields.io/github/stars/brian-emarquez/C-Plus-Plus-Course?style=flat)](https://github.com/brian-emarquez/C-Plus-Plus-Course/stargazers)
 
+<img src="images/logoban.gif" alt="Banner del curso de C++" width="600">
 
-## Ordenamientos
+</div>
 
-| Numeration   | Check  |    Topic      |   Quantization   |    Edit Gitpot    |    Downloads    |  link   |
-| ------------ |--------|-------------- |----------------- |------------------ |---------------- |-------- |
-|  041   | :heavy_check_mark: |[Metodo Burbuja](#Metodo-Burbuja)    |<img src="https://media0.giphy.com/media/KySrurVQTjRSGCI0Pn/giphy.gif" width="25px">     | 💻 | 💾 | [ ⬅️ Atras](https://github.com/brian-emarquez) | 
-|  042   | :heavy_check_mark: |[Metodo Burbuja Recursivo](#Metodo-Burbuja-Recursivo)    |<img src="https://media0.giphy.com/media/KySrurVQTjRSGCI0Pn/giphy.gif" width="25px">     | 💻 | 💾 | [ ⬅️ Atras](https://github.com/brian-emarquez) | 
-|  043   | :heavy_check_mark: |[Ordenamiento por Selección](#Ordenamiento-por-Selección)    |<img src="https://media0.giphy.com/media/KySrurVQTjRSGCI0Pn/giphy.gif" width="25px">     | 💻 | 💾 | [ ⬅️ Atras](https://github.com/brian-emarquez) | 
-|  044   | :heavy_check_mark: |[Ordenamiento por Insercion](#Ordenamiento-por-Insercion)    |<img src="https://media0.giphy.com/media/KySrurVQTjRSGCI0Pn/giphy.gif" width="25px">    | 💻 | 💾 | [ ⬅️ Atras](https://github.com/brian-emarquez) | 
+Este repositorio reúne 76 lecciones de C++, desde el primer "Hola mundo" hasta clases, punteros y algoritmos de ordenamiento. Cada carpeta contiene un ejemplo o ejercicio independiente, así que puedes seguir el orden propuesto o ir directo al tema que necesites.
 
-## Busquedas
+## Contenido
 
-| Numeration   | Check  |    Topic      |   Quantization   |    Edit Gitpot    |    Downloads    |  link  |
-| ------------ |--------|-------------- |----------------- |------------------ |---------------- |-------- |
-|  045   | :heavy_check_mark: |[Busqueda-Binaria](#Busqueda-Binaria)    |<img src="https://media0.giphy.com/media/KySrurVQTjRSGCI0Pn/giphy.gif" width="25px">     | 💻 | 💾| [ ⬅️ Atras](https://github.com/brian-emarquez) | 
+- [Empezar](#empezar)
+- [Lecciones](#lecciones)
+- [Guías](#guías)
+- [Sobre C++](#sobre-c)
+- [Recursos](#recursos)
+- [Contribuir](#contribuir)
+- [Licencia](#licencia)
 
-## Estructuras C++
+## Empezar
 
-| Numeration   | Check  |    Topic      |   Quantization   |    Edit Gitpot    |    Downloads    |  link   |
-| ------------ |--------|-------------- |----------------- |------------------ |---------------- |-------- |
-|  046-049     | :heavy_check_mark: |[Estructuras](#Estructuras)    |<img src="https://media0.giphy.com/media/KySrurVQTjRSGCI0Pn/giphy.gif" width="25px">     | 💻 | 💾| [ ⬅️ Atras](https://github.com/brian-emarquez) | 
+Los ejemplos están pensados para **Windows**: muchos usan `conio.h` o `system("pause")`, que no funcionan igual en Linux o macOS.
 
-## Funciones 
-
-| Numeration   | Check  |    Topic      |   Quantization   |    Edit Gitpot    |    Downloads    |  link   |
-| ------------ |--------|-------------- |----------------- |------------------ |---------------- |-------- |
-|  050-059   | :heavy_check_mark: |[Funciones C Plus Plus](#Funciones-C-Plus-Plus)    |<img src="https://media0.giphy.com/media/KySrurVQTjRSGCI0Pn/giphy.gif" width="25px">     | 💻 | 💾| [ ⬅️ Atras](https://github.com/brian-emarquez) | 
-
-## Punteros en C++
-
-| Numeration   | Check  |    Topic      |   Quantization   |    Edit Gitpot    |    Downloads    |  link   |
-| ------------ |--------|-------------- |----------------- |------------------ |---------------- |-------- |
-|  060   | :heavy_check_mark: |[Punteros](#Punteros)    |<img src="https://media0.giphy.com/media/KySrurVQTjRSGCI0Pn/giphy.gif" width="25px">     | 💻 | 💾| [ ⬅️ Atras](https://github.com/brian-emarquez) | 
-
-
-## Doc
-
-| Numeration   | Check  |    Topic      |   Quantization   |    Edit Gitpot    |    Downloads    |  link  |
-| ------------ |--------|-------------- |----------------- |------------------ |---------------- |-------- |
-|  A1   | :heavy_check_mark: |[Licencias](#Licencias)    |<img src="https://media0.giphy.com/media/KySrurVQTjRSGCI0Pn/giphy.gif" width="25px">     | 💻 | 💾| [ ⬅️ Atras](https://github.com/brian-emarquez) |
-|  A2   | :heavy_check_mark: |[Paradigmas de Programacion](#Paradigmas-de-Programacion)    |<img src="https://media0.giphy.com/media/KySrurVQTjRSGCI0Pn/giphy.gif" width="25px">     | 💻 | 💾| [ ⬅️ Atras](https://github.com/brian-emarquez) |
-|  A3   | :heavy_check_mark: |[Cambio del Estandar C++ VS](#Cambio-del-Estandar-C++-VS)    |<img src="https://media0.giphy.com/media/KySrurVQTjRSGCI0Pn/giphy.gif" width="25px">     | 💻 | 💾| [ ⬅️ Atras](https://github.com/brian-emarquez) |
-
-
-## Aditional
-
-| Numeration   | Check  |    Topic      |   Quantization   |    Edit Gitpot    |    Downloads    |  link   |
-| ------------ |--------|-------------- |----------------- |------------------ |---------------- |-------- |
-|  B1   |:heavy_check_mark: | [Play List Spotify](#Spotify)   | <img src="https://media.giphy.com/media/WsXaV66sPkBLoPMYQZ/giphy.gif" width="25px">      |:hourglass:     | 💻 | 💾 |[ ⬅️ Atras](https://github.com/brian-emarquez) | 
-|  B2   |:heavy_check_mark: | [Book](#book)  | <img src="https://media.giphy.com/media/WsXaV66sPkBLoPMYQZ/giphy.gif" width="25px">    | :hourglass:     | 💻 | 💾 | [ ⬅️ Atras](https://github.com/brian-emarquez) | 
-|  B3   |:heavy_check_mark: | [Games](#games)   | <img src="https://media.giphy.com/media/WsXaV66sPkBLoPMYQZ/giphy.gif" width="25px">     | :hourglass:     | 💻 | 💾 |[ ⬅️ Atras](https://github.com/brian-emarquez) |
-|  B4   |:heavy_check_mark: | [Indice TIOBE](#Indice-TIOBE)   | <img src="https://media.giphy.com/media/WsXaV66sPkBLoPMYQZ/giphy.gif" width="25px">     | :hourglass:     | 💻 | 💾 |[ ⬅️ Atras](https://github.com/brian-emarquez) |
-
- <table align="center">
-  <tr>
-    <h4 align="center" > Sistema de tipos: Fuerte, estático, nominativo </h4>
-    <td align="center" style="padding=0;width=50%;">
-    <img align="center" style="padding=0;" src="./images/movie.gif" />
-    </td>
-  </tr>
-</table>
-   
-## Bjarne Stroustrup
-
-<table align="center">
-  <tr>
-    <td align="center" style="padding=0;width=50%;">
-      <img align="center" style="padding=0;" src="./images/stroustrup1.jpg" />
-      <h4 align="center">  Influido por: AWK, Smalltalk 80, Lisp, C, C++, Pascal, sed, Unix shell </h4>
-    </td>
-  </tr>
-</table>
-
-
-<p>[A]Bjarne Stroustrup (n. 30 de diciembre de 1950 en Aarhus, Dinamarca) es un científico de la computación y catedrático de Ciencias de la Computación en la Universidad A&M de Texas. Ha destacado por desarrollar el lenguaje de programación C++. Citando palabras del propio Stroustrup:. </p>
-
-```
-Inventé C++, escribiendo sus primeras definiciones, y produciendo la primera implementación... 
-elegí y formulé los criterios de diseño para C++, confeccioné también sus principales utilidades, y
-fui responsable de elaborar extensas proposiciones en el comité de estándares de C++.
+```powershell
+git clone https://github.com/brian-emarquez/C-Plus-Plus-Course.git
+cd C-Plus-Plus-Course
 ```
 
-<table align="center">
-  <tr>
-      <td> Pagina Web </td>
-      <td> <a href="https://www.stroustrup.com"> www.stroustrup.com </a></td>
-  </tr>
-</table>
+### Con Visual Studio
 
- <table align="center">
-  <tr>
-    <td align="center" style="padding=0;width=50%;">
-    <img align="center" style="padding=0;" src="./images/stroustrup.gif" />
-    <h4 align="center" > Sistema de tipos: Fuerte, estático, nominativo </h4>
-    </td>
-  </tr>
-</table>
+1. Instala [Visual Studio](https://visualstudio.microsoft.com/es/) con la carga de trabajo **Desarrollo para el escritorio con C++**.
+2. Abre el archivo `.sln` de la lección. Si no tiene, abre su `.cpp` y compílalo como se explica abajo.
+3. Pulsa <kbd>Ctrl</kbd> + <kbd>F5</kbd> para compilar y ejecutar.
 
-## Caracteristicas
+Los proyectos se crearon con Visual Studio 2019 (herramientas `v142`). Si usas una versión posterior y te pide esas herramientas, haz clic derecho en la solución y elige **Redestinar solución**.
 
-<table>
+### Con Visual Studio Code
 
-  <tr>
-      <td>[B] Características de C++ </td>
-  </tr>
+1. Instala [Visual Studio Code](https://code.visualstudio.com/) y el compilador [MinGW-w64](https://www.mingw-w64.org/).
+2. Comprueba que el compilador responde con `g++ --version`.
+3. Instala las extensiones **C/C++** y **Code Runner**.
+4. Abre un `.cpp` y ejecútalo con Code Runner, o compílalo desde la terminal:
 
-   <tr>
-     <td>  Su sintaxis es heredada del lenguaje C </td>
-  </tr>
-
-  <tr>
-     <td>  Programa orientado a objetos (POO) </td>
-  </tr>
-
-  <tr>
-     <td>  Permite la agrupación de instrucciones </td> 
-  </tr>
-  
-  <tr>
-     <td> Lenguaje muy didáctico, con este lenguaje puedes aprender muchos otros lenguajes con gran facilidad. </td> 
-  </tr>
-
-   <tr>
-     <td>  Es portátil y tiene un gran número de compiladores en diferentes plataformas y sistemas operativo. </td> 
-  </tr>
-
-  <tr>
-      <td> Permite la separación de un programa en módulos que admiten compilación independiente </td> 
-  </tr>
-
-  <tr>
-      <td> Es un lenguaje de alto nivel </td> 
-  </tr>
-   
-   <tr>
-      <th colspan="2" scope="rowgroup"><img src="./images/logoc++.png" align="center" width="300px" /></th>
-   </tr>
-
-</table>
- 
-
-## Ejemplo
-
-[C] A continuación se cita un programa de ejemplo [hola mundo](https://es.wikipedia.org/wiki/Hola_mundo)  escrito en C++:
-
-```c++
-#include <iostream>
-
-using namespace std;
-
-int main()
-{
-    cout << "Hola mundo" << endl;
-    return 0;
-}
+```powershell
+g++ "HolaMundoCplusplus/HolaMundoc.cpp" -o hola.exe
+.\hola.exe
 ```
 
-## Tipo de datos
+<details>
+<summary>Ver la instalación en imágenes</summary>
 
-_[D] C++ tiene los siguientes tipos fundamentales:_
+**Extensión C/C++**
 
-| Types                                 | Description                |
-| -----------------------------------   | -------------------------- |
-| `char`                                | Caracteres.                |
-| `short`, `int`, `long`, `long long`   | Enteros.                   |
-| `float`, `double`, `long double`      | Números en coma flotante.  |
-| `bool`                                | Booleanos.                 |
-| `void`                                | Vacío.                     |
+![Instalación de la extensión C/C++](images/Instalar_c++.gif)
 
-El modificador `unsigned` se puede aplicar a enteros para obtener números sin signo (por omisión los enteros contienen signo), con lo que se consigue un rango mayor de números naturales.
+**Extensión Code Runner**
 
----
+![Instalación de Code Runner](images/code_runner.gif)
 
-## Instalacion en Visual Studio Code
+**Extensión C++ Intellisense (opcional)**
 
-[E] Descargar los siguintes archivos:<br>
+![Instalación de C++ Intellisense](images/c++intellisense.gif)
 
-📦 [Install Mingw-w64](http://mingw-w64.org/doku.php) Instalador del mingw-w64.<br>
+**Configuración de Code Runner**
 
-```
-c++ --version
-```
+![Configuración de Code Runner](images/configuracion.gif)
 
-```
-g++ --version
-```
-<!-- use less words -->
+</details>
 
--   Seleccion la imagen para hacer acercamiento
+### Compilar todo a la vez
 
-![c++](./images/cmd.PNG) 
-<!--<img src=https://raw.githubusercontent.com/BrianMarquez3/C-Plus-Plus-Course/master/images/cmd.PNG width=700 height=150>-->
+Con Visual Studio instalado, este script compila todos los ejemplos, salvo `Graphic`, y deja los ejecutables en `build/`:
 
-📦 [Install VS Code](https://code.visualstudio.com/) Instalador de Visual Studio Code.<br>
-
-```
-code --version
-```
--   ✔ Seleccion la imagen para hacer acercamiento (IntelliSense, debugging, and code browsing.)
-
-![c++](./images/code.PNG) 
-<!--<img src=https://raw.githubusercontent.com/BrianMarquez3/C-Plus-Plus-Course/master/images/code.PNG width=800 height=80>-->
-
-⚙ Configuración
-
--   ✔ Instalacion de la Extencion de Visual Studio code: C/C++
-
-![c++](./images/Instalar_c++.gif) 
-<!--<img src=https://raw.githubusercontent.com/BrianMarquez3/C-Plus-Plus-Course/master/images/Instalar_c++.gif>-->
-
--   ✔ Instalacion de la Extencion Code Runner (C, C++, Java, JavaScript, PHP, Python...)
-
-![c++](./images/code_runner.gif) 
-<!--<img src=https://raw.githubusercontent.com/BrianMarquez3/C-Plus-Plus-Course/master/images/code_runner.gif>-->
-
-
--   ✔ Instalacion de la Extencion C++ Intelisense (C/C++ Intellisense with the help of GNU Global tags)
-
-![c++](./images/c++intellisense.gif) 
-<!--<img src=https://raw.githubusercontent.com/BrianMarquez3/C-Plus-Plus-Course/master/images/c++intellisense.gif>-->
-
--   Configuracion de Code Runner
-
-![c++](./images/configuracion.gif) 
-<!--<img src=https://raw.githubusercontent.com/BrianMarquez3/C-Plus-Plus-Course/master/images/configuracion.gif>-->
-
-
-## Instalacion en Visual Studio
-
-[F]
-![c++](./images/visualstudiohome.png)
- 
-📦 [Install Visual Studio](https://visualstudio.microsoft.com/es/) Instalador de Visual Studio IDE.<br>
-
-## Instalacion en Visual Studio C++/CLR
-
-[G]
-📦 [Install CLR](https://marketplace.visualstudio.com/items?itemName=RichardKaiser.CppWinformsVS2019VSIX001) Instalador de C++/CLR Visual 
-Studio
-
-
-<P> Incluye Creación de Proyectos en c++, implantación de Interfaz Grafica y Deploy.
-Esta extensión extiende los proyectos de Visual Studio por C ++ Windows Forms . Las aplicaciones creadas por tales proyectos tienen una interfaz gráfica de usuario. Para más detalles, ver aquí . Los proyectos de formularios C ++ de Windows son una manera fácil de crear programas con una interfaz gráfica de usuario en C ++. El lenguaje de programación es C ++ para la lógica de negocios y C ++ / CLI (un dialecto C ++) para la interfaz gráfica de usuario. Los proyectos de C ++ Windows Forms son excelentes para aprender C ++. Visual C ++ para Windows Forms tiene casi todas las características estándar del lenguaje C ++ (C ++ 11 / C ++ 14 / C ++ 17). Como los programas no están restringidos a una consola simple para la interacción del usuario, son más atractivos, más flexibles y mucho más fáciles de usar. </P>
-
-### CLR Ejemplo
-
-```
-textBox1->AppendText("Hello World");
-```
-### Requerimientos
-
-
-Utilizando Interfas Grafica
-
-- Configuracion de Interfaz: Sistema
-
-![c++](./images/configuracion/configure1.png) 
-
-- Configuracion de Interfaz: Avanzado
-
-![c++](./images/configuracion/configure2.png) 
-
-- Ejemplo
-
-![c++](./images/graphics.png) 
-
----
-
-
-##  Introduccion y Entrada Salida
-
-|Number| File                    | Link        |    Code     | Version     | Estado      | Atras       |
-|:----:|----------------------------|:-----------:|:-----------:|:-----------:|:-----------:|:-----------:|
-|001   | [Introduccion y Entrada Salida  ](https://github.com/brian-emarquez/C-Plus-Plus-Course/tree/master/EntradaDatos)          |      ✔️     |   yes | yes | ✔️ | [⬅️Atras](#Tabla-de-contenidos) |
-|002   | [Hola Mundo Cplus plus  ](https://github.com/brian-emarquez/C-Plus-Plus-Course/tree/master/HolaMundoCplusplus)          |      ✔️     |  yes | yes | ✔️ | [⬅️Atras](#Tabla-de-contenidos) |
-|003   | [Calculadora](https://github.com/brian-emarquez/C-Plus-Plus-Course/tree/master/Calculadora)          |      ✔️     |  yes | yes | ✔️ | [⬅️Atras](#Tabla-de-contenidos) |
-|004   | [Cajero Automatico](https://github.com/brian-emarquez/C-Plus-Plus-Course/tree/master/Cajero%20Automatico)          |      ✔️     |  yes | yes | ✔️ | [⬅️Atras](#Tabla-de-contenidos) |
-
- ## Expresiones y Operadores
- 
-|Number| File                  | Link        |    Code     | Version     | Estado      | Atras       |
-|:----:|-----------------------|:-----------:|:-----------:|:-----------:|:-----------:|:-----------:|
-|005   | [Operaciones 1 ](https://github.com/brian-emarquez/C-Plus-Plus-Course/tree/master/Operaciones%201)     |      ✔️     | yes | yes | ✔️ | [⬅️Atras](#Tabla-de-contenidos) |
-|006   | [Operaciones 2](https://github.com/brian-emarquez/C-Plus-Plus-Course/tree/master/Operaciones%202)      |      ✔️     | yes | yes | ✔️ | [⬅️Atras](#Tabla-de-contenidos) |
-|007   | [Operaciones 3](https://github.com/brian-emarquez/C-Plus-Plus-Course/tree/master/Operaciones%203)      |      ✔️     | yes | yes | ✔️ | [⬅️Atras](#Tabla-de-contenidos) |
-|008   | [Operaciones 4](https://github.com/brian-emarquez/C-Plus-Plus-Course/tree/master/Operaciones%204)      |      ✔️     | yes | yes | ✔️ | [⬅️Atras](#Tabla-de-contenidos) |
-|009   | [Operaciones 5](https://github.com/brian-emarquez/C-Plus-Plus-Course/tree/master/Operaciones%205)      |      ✔️     | yes | yes | ✔️ | [⬅️Atras](#Tabla-de-contenidos) |
-
-
-##  Condicionales  
-
-|Number| Carpeta                    | Link        |      Code   | Version     | Estado      | Atras       |
-|:----:|----------------------------|:-----------:|:-----------:|:-----------:|:-----------:|:-----------:|
-|010   | [Condicional IF](https://github.com/brian-emarquez/C-Plus-Plus-Course/tree/master/Condicional%20-%20IF)     |      ✔️     |  yes | yes | ✔️ | [⬅️Atras](#Tabla-de-contenidos) |
-|011   | [Switch](https://github.com/brian-emarquez/C-Plus-Plus-Course/tree/master/Condicional%20-%20Switch)   |      ✔️     | yes | yes | ✔️ | [⬅️Atras](#Tabla-de-contenidos) |
-
-
-## Bucles o Ciclos
-
-|Number| Carpeta                    | Link        |    Code     | Version     | Estado      | Atras       |
-|:----:|----------------------------|:-----------:|:-----------:|:-----------:|:-----------:|:-----------:|
-|  012| [While](https://github.com/brian-emarquez/C-Plus-Plus-Course/tree/master/Bucle%20-%20while)     |      ✔️     | yes | yes | ✔️ |  [⬅️Atras](#Tabla-de-contenidos) |
-|  013| [Do-While](https://github.com/brian-emarquez/C-Plus-Plus-Course/tree/master/Bucle%20-%20Do%20While)     |      ✔️     | yes | yes | ✔️ | [⬅️Atras](#Tabla-de-contenidos) |
-|  014| [For](https://github.com/brian-emarquez/C-Plus-Plus-Course/tree/master/Bucle%20-%20For)     |      ✔️     |  yes | yes | ✔️ | [⬅️Atras](#Tabla-de-contenidos) |
-
-## Arreglos     
-
-|Number| Carpeta                   | Link        |   Code      | Version     | Estado      | Atras       |
-|:----:|----------------------------|:-----------:|:-----------:|:-----------:|:-----------:|:-----------:|
-|  015 | [Array](https://github.com/brian-emarquez/C-Plus-Plus-Course/tree/master/Arrays)    |      ✔️     | yes | yes | ✔️ | [⬅️Atras](#Tabla-de-contenidos) |
-|  016 | [Array 2 ](https://github.com/brian-emarquez/C-Plus-Plus-Course/tree/master/Arrays)    |      ✔️     | yes | yes | ✔️ | [⬅️Atras](#Tabla-de-contenidos) |
-|  017 | [Array Almacenado de Contenido](https://github.com/brian-emarquez/C-Plus-Plus-Course/tree/master/Array%20%20Almacenado%20de%20Contenido)    |      ✔️     | yes | yes | ✔️ | [⬅️Atras](#Tabla-de-contenidos) |
-|  018 | [Array Mayor elemento](https://github.com/brian-emarquez/C-Plus-Plus-Course/tree/master/Array%20Mayor%20elemento)    |      ✔️     | yes | yes | ✔️ | [⬅️Atras](#Tabla-de-contenidos) |
-|  019 | [Array con indices](https://github.com/brian-emarquez/C-Plus-Plus-Course/tree/master/Arrays%20con%20Indices)    |      ✔️     |  yes | yes | ✔️ |[⬅️Atras](#Tabla-de-contenidos) |
-
-## Matrices o Tablas        
-
-|Number| Carpeta                   | Link        |   Code      | Version      | Estado     | Atras      |
-|:----:|----------------------------|:-----------:|:-----------:|:-----------:|:-----------:|:----------:|
-|  020 |[Matrices](https://github.com/brian-emarquez/C-Plus-Plus-Course/tree/master/Matrices)    |      ✔️     |  yes | yes | ✔️ |[⬅️Atras](#Tabla-de-contenidos) |
-|  021 |[Matrices II](https://github.com/brian-emarquez/C-Plus-Plus-Course/tree/master/Matrices%20II)    |      ✔️     |  yes | yes | ✔️ |[⬅️Atras](#Tabla-de-contenidos) |
-|  022 |[Matrices Copy Content to Another Array](https://github.com/brian-emarquez/C-Plus-Plus-Course/tree/master/Matrices%20Copy%20Content%20to%20Another%20Array)   |      ✔️     |  yes | yes | ✔️ |[⬅️Atras](#Tabla-de-contenidos) |
-
-
-## Cadenas  
-
-|Number| File                       | Link        |   Code      | Version     | Estado      | Atras       |
-|:----:|----------------------------|:-----------:|:-----------:|:-----------:|:-----------:|:-----------:|
-|  021 |[Logitud de Cadena](https://github.com/brian-emarquez/C-Plus-Plus-Course/tree/master/Logitud%20de%20Cadena)   |      ✔️     |  yes | yes | ✔️ |[⬅️Atras](#Tabla-de-contenidos) |
-|  022 |[Cadenas - Comparar cadenas](https://github.com/brian-emarquez/C-Plus-Plus-Course/tree/master/Cadenas%20-%20Comparar%20cadenas)   |      ✔️     | yes | yes | ✔️ |[⬅️Atras](#Tabla-de-contenidos) |
-|  023 |[Logitud de Cadena](https://github.com/brian-emarquez/C-Plus-Plus-Course/tree/master/Logitud%20de%20Cadena)   |      ✔️     |  yes | yes | ✔️ | [⬅️Atras](#Tabla-de-contenidos) |
-|  024 |[Cadenas - Concatenar una cadena con otra - Función strcat](https://github.com/brian-emarquez/C-Plus-Plus-Course/tree/master/Cadenas%20-%20Concatenar%20una%20cadena%20con%20otra%20-%20Funci%C3%B3n%20strcat())   |      ✔️     |  yes | yes | ✔️ |[⬅️Atras](#Tabla-de-contenidos) |
-|  025 |[Cadenas - Ejercicio Contando cada vocal en una frase](https://github.com/brian-emarquez/C-Plus-Plus-Course/tree/master/Cadenas%20-%20Ejercicio%20Contando%20cada%20vocal%20en%20una%20frase)   |      ✔️     | yes | yes | ✔️ |[⬅️Atras](#Tabla-de-contenidos) |
-|  026 |[Cadenas - Invertir una cadena](https://github.com/brian-emarquez/C-Plus-Plus-Course/tree/master/Cadenas%20-%20Invertir%20una%20cadena)   |      ✔️     |  yes | yes | ✔️ |[⬅️Atras](#Tabla-de-contenidos) |
-|  027 |[Cadenas - Pasar un a Palabra a Minusculas](https://github.com/brian-emarquez/C-Plus-Plus-Course/tree/master/Cadenas%20-%20Pasar%20un%20a%20Palabra%20a%20Minusculas)   |      ✔️     | yes | yes | ✔️ |[⬅️Atras](#Tabla-de-contenidos) |
-|  028 |[Cadenas - Pasar un palabra a MAYUSCULAS](https://github.com/brian-emarquez/C-Plus-Plus-Course/tree/master/Cadenas%20-%20Pasar%20un%20palabra%20a%20MAYUSCULAS)   |      ✔️     |  yes | yes | ✔️ |[⬅️Atras](#Tabla-de-contenidos) |
-|  029 |[Cadenas - Transformar una Cadena a numeros](https://github.com/brian-emarquez/C-Plus-Plus-Course/tree/master/Cadenas%20-%20Transformar%20una%20Cadena%20a%20numeros)   |      ✔️     | yes | yes | ✔️ | [⬅️Atras](#Tabla-de-contenidos) |
-
-## Funciones Predeterminadas 
-
-|Number| File                       | Link        |   Code      | Version     | Estado      | Atras       |
-|:----:|----------------------------|:-----------:|:-----------:|:-----------:|:-----------:|:-----------:|
-|  030 |[Funciones](https://github.com/brian-emarquez/C-Plus-Plus-Course/tree/master/Funciones)   |      ✔️     |  yes | yes | ✔️ |[⬅️Atras](#Tabla-de-contenidos) |
-|  031 |[Funciones II](https://github.com/brian-emarquez/C-Plus-Plus-Course/tree/master/Funciones%20II%20-%20una%20clase%20con%20una%20funcion%20miembro)   |      ✔️     | yes | yes | ✔️ |[⬅️Atras](#Tabla-de-contenidos) |
-|  032 |[Funciones III](https://github.com/brian-emarquez/C-Plus-Plus-Course/tree/master/Funciones%20III%20-%20miembros%20de%20datos)   |      ✔️     |  yes | yes | ✔️ |[⬅️Atras](#Tabla-de-contenidos) |
-|  033 |[Funciones IV](https://github.com/brian-emarquez/C-Plus-Plus-Course/tree/master/Funciones%20IV%20-Objetos%20mediante%20Constructores)  |      ✔️     | yes | yes | ✔️ |[⬅️Atras](#Tabla-de-contenidos) |
-|  034 |[Funciones V](https://github.com/brian-emarquez/C-Plus-Plus-Course/tree/master/Funciones%20V%20-%20Colocar%20una%20clase%20en%20un%20harchivo%20separado)   |      ✔️     |  yes | yes | ✔️ |[⬅️Atras](#Tabla-de-contenidos) |
-|  035 |[Funciones VI](https://github.com/brian-emarquez/C-Plus-Plus-Course/tree/master/Funciones%20VI%20-%20Separa%20la%20interfaz%20de%20la%20implementacion)   |      ✔️     | yes | yes | ✔️ |[⬅️Atras](#Tabla-de-contenidos) |
-
-
-## Constructores
-
-<table>
-  <tr>
-       <td>`Funciones`</td>
-  </tr>
-  <tr>
-       <td>Las funciones son un conjunto de procedimiento encapsulados en un bloque, usualmente reciben parámetros, cuyos valores utilizan para efectuar operaciones y adicionalmente retornan un valor. Esta definición proviene de la definición de función matemática la cual posee un dominio y un rango, es decir un conjunto de valores que puede tomar y un conjunto de valores que puede retornar luego de cualquier operación.</td>
-  </tr>
-  <tr>
-       <td>`Métodos`</td>
-  </tr>
-  <tr>
-       <td>Los métodos y las funciones son funcionalmente idénticos, pero su diferencia radica en el contexto en el que existen. Un método también puede recibir valores, efectuar operaciones con estos y retornar valores, sin embargo en método está asociado a un objeto, básicamente un método es una función que pertenece a un objeto o clase, mientras que una función existe por sí sola, sin necesidad de un objeto para ser usada.</td>
-  </tr>
-  <tr>
-       <td>`Procedimientos`</td>
-  </tr>
-   <tr>
-      <td>Los procedimientos son básicamente lo un conjunto de instrucciones que se ejecutan sin retornar ningún valor, hay quienes dicen que un procedimiento no recibe valores o argumentos, sin embargo en la definición no hay nada que se lo impida. En el contexto de C++ un procedimiento es básicamente una función void que no nos obliga a utilizar una sentencia return.</td>
-  </tr>
-
-</table>
-
-
-### Nota
-
-```
-- Procedimiento: Es un conjunto de instrucciones que cumplen una tarea
-- Función: Como un procedimiento pero retorna un valor
-- Clase: Concepto de programación orientada a objetos, es una forma de encapsular funcionalidad, contiene campos y métodos.
-- Método: Puede ser un procedimiento o una función, la diferencia es que le pertenece a una clase.
+```powershell
+powershell -ExecutionPolicy Bypass -File .github/scripts/build.ps1
 ```
 
-```c++
-public class ConsoleTest
-{
-    public void Saludo()
-    {
-        Console.WriteLine("¡Hola!");
-    }
+Para compilar solo algunas carpetas, agrega un filtro, por ejemplo `-Filter "Puntero*"`.
+
+## Lecciones
+
+| Tema | Lecciones |
+| --- | :---: |
+| [Introducción y entrada/salida](#introducción-y-entradasalida) | 01–06 |
+| [Expresiones y operadores](#expresiones-y-operadores) | 07–16 |
+| [Condicionales](#condicionales) | 17–18 |
+| [Bucles](#bucles) | 19–23 |
+| [Arreglos](#arreglos) | 24–27 |
+| [Matrices](#matrices) | 28–30 |
+| [Cadenas](#cadenas) | 31–39 |
+| [Funciones](#funciones) | 40–49 |
+| [Estructuras](#estructuras) | 50–54 |
+| [Punteros](#punteros) | 55–57 |
+| [Clases y objetos](#clases-y-objetos) | 58–70 |
+| [Ordenamiento y búsqueda](#ordenamiento-y-búsqueda) | 71–75 |
+| [Interfaz gráfica](#interfaz-gráfica) | 76 |
+
+### Introducción y entrada/salida
+
+| N.º | Lección |
+| :---: | --- |
+| 01 | [Hola mundo en C](HolaMundoC/) |
+| 02 | [Hola mundo en C++](HolaMundoCplusplus/) |
+| 03 | [Tipos de datos básicos](Tipos%20de%20datos/) |
+| 04 | [Leer datos del teclado](EntradaDatos/) |
+| 05 | [Calculadora básica](Calculadora/) |
+| 06 | [Simulador de cajero automático](Cajero%20Automatico/) |
+
+### Expresiones y operadores
+
+| N.º | Lección |
+| :---: | --- |
+| 07 | [Operaciones aritméticas básicas](Operaciones%201/) |
+| 08 | [Expresión `(a / b) + 1`](Operaciones%202/) |
+| 09 | [Expresión con fracciones anidadas](Operaciones%203/) |
+| 10 | [Nota final con media ponderada](Operaciones%204/) |
+| 11 | [Raíz cuadrada y potencia con `sqrt` y `pow`](Operaciones%205/) |
+| 12 | [Las cuatro operaciones con decimales](Operaciones%20Matematicas/) |
+| 13 | [Intercambiar dos variables](Intercambio%20de%20valores/) |
+| 14 | [Intercambiar dos variables, otra versión](IntercambioVariables/) |
+| 15 | [Intercambiar con `swap()`](Funcion%20-%20Swap/) |
+| 16 | [Tamaño de cada tipo con `sizeof`](Funcion%20Sizeof/) |
+
+### Condicionales
+
+| N.º | Lección |
+| :---: | --- |
+| 17 | [`if` / `else`](Condicional%20-%20IF/) |
+| 18 | [`switch`](Condicional%20-%20Switch/) |
+
+### Bucles
+
+| N.º | Lección |
+| :---: | --- |
+| 19 | [`while`](Bucle%20-%20while/) |
+| 20 | [`do while`](Bucle%20-%20Do%20While/) |
+| 21 | [`for`](Bucle%20-%20For/) |
+| 22 | [Ejercicio: tabla de multiplicar](Bucle%20-%20For%20-%20Ejercicio%201/) |
+| 23 | [Ejercicio: serie de Fibonacci](Serie%20fibonacci/) |
+
+### Arreglos
+
+| N.º | Lección |
+| :---: | --- |
+| 24 | [Sumar los elementos de un arreglo](Arrays/) |
+| 25 | [Unir dos arreglos en uno nuevo](Array%20%20Almacenado%20de%20Contenido/) |
+| 26 | [Encontrar el elemento mayor](Array%20Mayor%20elemento/) |
+| 27 | [Recorrer un arreglo con sus índices](Arrays%20con%20Indices/) |
+
+### Matrices
+
+| N.º | Lección |
+| :---: | --- |
+| 28 | [Matrices bidimensionales](Matrices/) |
+| 29 | [Comprobar si una matriz es simétrica](Matrices%20II/) |
+| 30 | [Copiar una matriz en otra (pendiente: solo tiene el enunciado)](Matrices%20Copy%20Content%20to%20Another%20Array/) |
+
+### Cadenas
+
+| N.º | Lección |
+| :---: | --- |
+| 31 | [Declarar y leer cadenas](Cadenas/) |
+| 32 | [Longitud de una cadena](Logitud%20de%20Cadena/) |
+| 33 | [Comparar cadenas](Cadenas%20-%20Comparar%20cadenas/) |
+| 34 | [Concatenar con `strcat()`](Cadenas%20-%20Concatenar%20una%20cadena%20con%20otra%20-%20Funci%C3%B3n%20strcat%28%29/) |
+| 35 | [Invertir una cadena](Cadenas%20-%20Invertir%20una%20cadena/) |
+| 36 | [Convertir a mayúsculas](Cadenas%20-%20Pasar%20un%20palabra%20a%20MAYUSCULAS/) |
+| 37 | [Convertir a minúsculas](Cadenas%20-%20Pasar%20un%20a%20Palabra%20a%20Minusculas/) |
+| 38 | [Convertir una cadena en número](Cadenas%20-%20Transformar%20una%20Cadena%20a%20numeros/) |
+| 39 | [Ejercicio: contar las vocales de una frase](Cadenas%20-%20Ejercicio%20Contando%20cada%20vocal%20en%20una%20frase/) |
+
+### Funciones
+
+| N.º | Lección |
+| :---: | --- |
+| 40 | [Declarar y usar funciones](Funciones2/) |
+| 41 | [Ejercicio: multiplicación](Funciones2-Ejercicio/) |
+| 42 | [Ejercicio: potencia](Funciones2-EjercicioII-ElevacionNumero/) |
+| 43 | [Plantillas de función](Funciones2%20-%20Plantillas%20de%20Funcion/) |
+| 44 | [Ejercicio: plantilla que muestra cualquier tipo](Funciones2-EjercicioIII-EnviandoDatos/) |
+| 45 | [Parámetros por referencia](Funciones2%20-%20ParametrosPorReferencia/) |
+| 46 | [Devolver varios valores](Funciones2%20-%20DevolverValoresMultiples/) |
+| 47 | [Recursividad](Funciones2%20-%20Recursividad/) |
+| 48 | [Suma recursiva](Funciones2%20RecursividadSuma/) |
+| 49 | [Potencia recursiva](Funciones2%20%20-%20ElevacionNumeroRecursividad/) |
 
-    public int Suma(int a, int b)
-    {
-        return a + b;
-    }
-}
-```
+### Estructuras
 
-_En este ejemplo_
+| N.º | Lección |
+| :---: | --- |
+| 50 | [Estructuras básicas](Estructuras%20Basicas/) |
+| 51 | [Estructuras anidadas](Estructuras%20anidadas/) |
+| 52 | [Ejercicio: categoría de un corredor](Estrutura%20Ejercicio%20-%20CategoriaCorredor/) |
+| 53 | [Ejercicio: mayor y menor salario (incompleto: no imprime el resultado)](Estructuras%20EjercicioII-EmpleadoMayorMenorSalario/) |
+| 54 | [Ejercicio: promedio de un alumno](EstructuraEjercicio%20-%20EstructurasAnidadasPromedio/) |
 
-- ConsoleTest es una clase
-- Saludo es un método y un procedimiento. Como no devuelve un valor es tipo void
-- Suma es un método y una función
+### Punteros
 
+| N.º | Lección |
+| :---: | --- |
+| 55 | [Direcciones de memoria y punteros](Puntero/) |
+| 56 | [Par o impar usando punteros](Puntero%20-%20Numero%20Par%20e%20Impar/) |
+| 57 | [Punteros dobles y triples](PunteroDoble/) |
 
-|Number| File                       | Link        |  Code       | Version     | Estado     | Atras       |
-|:----:|----------------------------|:-----------:|:-----------:|:-----------:|:-----------:|:----------:|
-| 036  |[Constructores](https://github.com/brian-emarquez/C-Plus-Plus-Course/tree/master/Constructores)   |      ✔️     | yes | yes | ✔️ | [⬅️Atras](#Tabla-de-contenidos) |
-| 037  |[Constructoes y Modificadores](https://github.com/brian-emarquez/C-Plus-Plus-Course/tree/master/Constructoes%20y%20Modificadores)   |      ✔️     | yes | yes | ✔️ | [⬅️Atras](#Tabla-de-contenidos) |
+### Clases y objetos
 
+| N.º | Lección |
+| :---: | --- |
+| 58 | [Primera clase y sus funciones](Funciones/) |
+| 59 | [Clase con una función miembro](Funciones%20II%20-%20una%20clase%20con%20una%20funcion%20miembro/) |
+| 60 | [Función miembro con un parámetro](Funciones%20con%20un%20Parametro/) |
+| 61 | [Miembros de datos](Funciones%20-%20Mienbros%20de%20datos/) |
+| 62 | [Miembros de datos, segunda parte](Funciones%20III%20-%20miembros%20de%20datos/) |
+| 63 | [Inicializar objetos con constructores](Funciones%20IV%20-Objetos%20mediante%20Constructores/) |
+| 64 | [Clase en un archivo separado](Funciones%20V%20-%20Colocar%20una%20clase%20en%20un%20harchivo%20separado/) |
+| 65 | [Separar interfaz e implementación](Funciones%20VI%20-%20Separa%20la%20interfaz%20de%20la%20implementacion/) |
+| 66 | [Constructores](Constructores/) |
+| 67 | [Constructores y métodos de acceso](Constructoes%20y%20Modificadores/) |
+| 68 | [Acceso `public`](Public/) |
+| 69 | [Acceso `private`](Private/) |
+| 70 | [Acceso `protected`](Protected/) |
 
-## Modificadores de Acceso
+### Ordenamiento y búsqueda
 
-|Number| File                       | Link        |    Home     |  Version    | Estado      | Atras       |
-|:----:|----------------------------|:-----------:|:-----------:|:-----------:|:-----------:|:-----------:|
-| 038  |[public](https://github.com/brian-emarquez/C-Plus-Plus-Course/tree/master/Public)   |      ✔️     |  yes | yes | ✔️ |[⬅️Atras](#Tabla-de-contenidos) |
-| 039  |[private](https://github.com/brian-emarquez/C-Plus-Plus-Course/tree/master/Private)   |      ✔️     |  yes | yes | ✔️ |[⬅️Atras](#Tabla-de-contenidos) |
-| 040  |[Protected](https://github.com/brian-emarquez/C-Plus-Plus-Course/tree/master/Protected)   |      ✔️     |  yes | yes | ✔️ |[⬅️Atras](#Tabla-de-contenidos) |
+| N.º | Lección |
+| :---: | --- |
+| 71 | [Método burbuja](Ordenamientos%20%20-%20M%C3%A9todo%20Burbuja/) |
+| 72 | [Método burbuja recursivo](Ordenamientos%20%20-%20Metodo%20Burbuja%20Recursivo/) |
+| 73 | [Ordenamiento por selección](Ordenamiento%20por%20Selecci%C3%B3n/) |
+| 74 | [Ordenamiento por inserción](Ordenamiento-porInsercion/) |
+| 75 | [Búsqueda binaria](Busqueda%20Binaia/) |
 
+### Interfaz gráfica
 
----
+| N.º | Lección |
+| :---: | --- |
+| 76 | [Formulario con C++/CLI y Windows Forms](Graphic/) |
 
-## Ordenamientos
+Esta última lección necesita la extensión [C++/CLR Windows Forms](https://marketplace.visualstudio.com/items?itemName=RichardKaiser.CppWinformsVS2019VSIX001) para Visual Studio 2019.
 
-![c++](./images/ordenamientos.png) 
+<details>
+<summary>Ver la configuración del proyecto gráfico</summary>
 
-### Metodo Burbuja
+**Vinculador → Sistema**
 
-|Number| File                       | Link        |    Version  | Estado      | Atras       |
-|:----:|----------------------------|:-----------:|:-----------:|:-----------:|:-----------:|
-| 041  | [Metodo Burbuja ](https://github.com/brian-emarquez/C-Plus-Plus-Course/tree/master/Ordenamientos%20%20-%20M%C3%A9todo%20Burbuja)          |      ✔️     |  yes | yes | ✔️ |  [⬅️Atras](#Tabla-de-contenidos) |
+![Configuración del sistema del vinculador](images/configuracion/configure1.png)
 
-### Metodo Burbuja Recursivo
+**Vinculador → Avanzado**
 
-|Number| File                       | Link        |    Code     | Version     | Estado      | Atras       |
-|:----:|----------------------------|:-----------:|:-----------:|:-----------:|:-----------:|:-----------:|
-| 042  | [Metodo Burbuja Recursivo](https://github.com/brian-emarquez/C-Plus-Plus-Course/tree/master/Ordenamientos%20%20-%20Metodo%20Burbuja%20Recursivo)          |      ✔️     |  yes | yes | ✔️ | [⬅️Atras](#Tabla-de-contenidos) |
+![Configuración avanzada del vinculador](images/configuracion/configure2.png)
 
-### Ordenamiento por Selección 
+**Resultado**
 
-|Number| File                       | Link        |   Code      | Version     | Estado      |atras        |
-|:----:|----------------------------|:-----------:|:-----------:|:-----------:|:-----------:|:-----------:|
-| 043  | [Ordenamiento por Selección ](https://github.com/brian-emarquez/C-Plus-Plus-Course/tree/master/Ordenamiento%20por%20Selecci%C3%B3n)          |      ✔️     |  yes | yes | ✔️ | [⬅️Atras](#Tabla-de-contenidos) |
+![Ejemplo de interfaz gráfica](images/graphics.png)
 
+</details>
 
-### Ordenamiento por Insercion
+## Guías
 
-|Number| File                       | Link        |   Code      | Version     | Estado      |Atras        |
-|:----:|----------------------------|:-----------:|:-----------:|:-----------:|:-----------:|:-----------:|
-| 044  | [Ordenamiento por Insercion](https://github.com/brian-emarquez/C-Plus-Plus-Course/tree/master/Ordenamiento-porInsercion)          |      ✔️     |  yes | yes | ✔️ | [⬅️Atras](#Tabla-de-contenidos) |
+- [Paradigmas de programación](Paradigmas%20de%20Programacion/)
+- [Cambiar el estándar de C++ en Visual Studio](CambiarEstandar/)
+- [Licencias de software](Licencias/)
 
----
+## Sobre C++
 
-## Busquedas
+Bjarne Stroustrup empezó a diseñar C++ en 1979 para añadir a C mecanismos de manipulación de objetos. Es un lenguaje compilado, de tipado estático y multiparadigma: admite programación estructurada, orientada a objetos y genérica.
 
-![c++](./images/busquedas.png) 
+| Tipo | Uso |
+| --- | --- |
+| `char` | Caracteres |
+| `short`, `int`, `long`, `long long` | Enteros |
+| `float`, `double`, `long double` | Números en coma flotante |
+| `bool` | Verdadero o falso |
+| `void` | Ausencia de valor |
 
-### Busqueda Binaria 
+El modificador `unsigned` crea enteros sin signo, que admiten valores positivos más grandes.
 
-|Number| File                    | Link        |    Code     | Version      | Estado     | Atras       |      
-|:----:|-------------------------|:-----------:|:-----------:|:-----------:|:-----------:|:-----------:|
-| 045  | [Busqueda Binaria](https://github.com/brian-emarquez/C-Plus-Plus-Course/tree/master/Busqueda%20Binaia)          |      ✔️     |   yes | yes | ✔️ |[⬅️Atras](#Tabla-de-contenidos) |
+**Función, procedimiento y método**
 
----
+- **Función**: bloque de código que recibe parámetros y devuelve un valor.
+- **Procedimiento**: función que no devuelve nada; en C++ se declara `void`.
+- **Método**: función que pertenece a una clase; en C++ se llama *función miembro*.
 
-## Estructuras
+## Recursos
 
-|Numeration| File                     | Link        |     Code    | Version      | Estado     | Atras       |
-|:--------:|:------------------------:|:-----------:|:-----------:|:-----------:|:-----------:|:-----------:|
-| 046 | [Estructuras basicas](https://github.com/brian-emarquez/C-Plus-Plus-Course/tree/master/Estructuras%20Basicas)          |      ✔️     |   yes | yes | ✔️ |[⬅️Atras](#Estructuras) |
-| 047 | [Estructuras anidadas](https://github.com/brian-emarquez/C-Plus-Plus-Course/tree/master/Estructuras%20anidadas)          |      ✔️     |   yes | yes | ✔️ |[⬅️Atras](#Estructuras) |
-| 048 | [Estrutura Ejercicio - CategoriaCorredor ](https://github.com/brian-emarquez/C-Plus-Plus-Course/tree/master/Estrutura%20Ejercicio%20-%20CategoriaCorredor)          |      ✔️     |  yes | yes | ✔️ |[⬅️Atras](#Estructuras) |
-| 049 | [Estructuras Ejercicio Empleado Mayor Menor Salario ](https://github.com/brian-emarquez/C-Plus-Plus-Course/tree/master/Estructuras%20EjercicioII-EmpleadoMayorMenorSalario)          |      ✔️     |  yes | yes | ✔️ |[⬅️Atras](#Estrucutras) |
+- [Resolviendo problemas con C++](https://www.udemy.com/course/resolviendo-problemas-con-c/), de Alejandro Miguel Taboada: el curso de Udemy en el que se basa este material.
+- *C++ Cómo Programar*, de Paul y Harvey Deitel, 9.ª edición (ISBN 978-607-32-2739-1).
+- [Sitio web de Bjarne Stroustrup](https://www.stroustrup.com).
+- [Índice TIOBE](https://www.tiobe.com/tiobe-index/) de popularidad de lenguajes.
+- [Lista de Spotify para programar](https://open.spotify.com/playlist/5WeJBsezZBzGxr3bI0k68e).
 
-## Funciones C Plus Plus
+Otros repositorios del autor: [C# Training](https://github.com/brian-emarquez/C-Sharp-Training) y [Learning Microsoft SQL Server](https://github.com/brian-emarquez/Learning-Microsoft-SQL-SERVER).
 
-<table align="center">
-  <tr>
-    <td align="center" style="padding=0;width=50%;">
-      <img align="center" style="padding=0;" src="./images/template.png" />
-    </td>
-  </tr>
-</table>
-   
-<table align="center">
-  <tr>
-    <td align="center" style="padding=0;width=50%;">
-      <img align="center" style="padding=0;" src="./images/funcionesEjercicio1.png" />
-    </td>
-  </tr>
-</table>
+## Contribuir
 
----   
+Las correcciones y los ejemplos nuevos son bienvenidos. Lee la [guía de contribución](CONTRIBUTING.md) antes de abrir un pull request.
 
-|Numeration| File                    | Link |    Code       | Version      | Estado     | Atras |
-|:--------:|----------------------------|:-----------:|:-----------:|:-----------:|:-----------:|:-----------:|
-| 050 | [Funciones ](https://github.com/brian-emarquez/C-Plus-Plus-Course/tree/master/Funciones2)          |      ✔️     |  yes | yes | ✔️ | [⬅️Atras](#Funciones) |
-| 051 | [Funciones PLantillas de fucion](https://github.com/brian-emarquez/C-Plus-Plus-Course/tree/master/Estructuras%20anidadas)          |      ✔️     |   yes | yes | ✔️ | [⬅️Atras](#Funciones) |
-| 052 | [Funciones Ejercicio I Multiplicacion](https://github.com/brian-emarquez/C-Plus-Plus-Course/tree/master/Funciones2-Ejercicio)          |      ✔️     |  yes | yes | ✔️ |[⬅️Atras](#Funciones) |
-| 053 | [Funciones Ejercicio II Potencia](https://github.com/brian-emarquez/C-Plus-Plus-Course/tree/master/Funciones2-EjercicioII-ElevacionNumero)          |      ✔️     |   yes | yes | ✔️ |[⬅️Atras](#Funciones) |
-| 054 | [Funciones2 - Plantillas de Funcion](https://github.com/brian-emarquez/C-Plus-Plus-Course/tree/master/Funciones2%20-%20Plantillas%20de%20Funcion)          |      ✔️     |   yes | yes | ✔️ |[⬅️Atras](#Funciones) |
-| 055 | [Funciones2 - Parametos por Referencia](https://github.com/brian-emarquez/C-Plus-Plus-Course/tree/master/Funciones2%20-%20ParametrosPorReferencia)          |      ✔️     |   yes | yes | ✔️ |[⬅️Atras](#Funciones) |
-| 056 | [Funciones2 - DevolverValoresMultiples](https://github.com/brian-emarquez/C-Plus-Plus-Course/tree/master/Funciones2%20-%20ParametrosPorReferencia)          |      ✔️     |   yes | yes | ✔️ |[⬅️Atras](#Funciones) |
-| 057 | [Funciones2 - Recursividad](https://github.com/brian-emarquez/C-Plus-Plus-Course/tree/master/Funciones2%20-%20Recursividad)          |      ✔️     |   yes | yes | ✔️ |[⬅️Atras](#Funciones) |
-| 058 | [Funciones2 - Recursividad Suma](https://github.com/brian-emarquez/C-Plus-Plus-Course/tree/master/Funciones2%20RecursividadSuma)          |      ✔️     |   yes | yes | ✔️ |[⬅️Atras](#Funciones) |
-| 059 | [Funciones2 - Elevacion de un número con recursividad](https://github.com/brian-emarquez/C-Plus-Plus-Course/tree/master/Funciones2%20%20-%20ElevacionNumeroRecursividad)          |      ✔️     |   yes | yes | ✔️ |[⬅️Atras](#Funciones) |
+Si el curso te sirve, puedes dejar una estrella ⭐ o [hacer una donación por PayPal](https://www.paypal.com/donate?hosted_button_id=98U3T62494H9Y).
 
+## Licencia
 
-## Punteros
-
-* Example
-
-```c++
-int numero, *dir_numero;
-
-	cout << "Digite un Numero: "; cin >> numero;
-
-	dir_numero = &numero; // Guardando la posicion de memoria
-
-	if (*dir_numero % 2 == 0) {
-		cout << "El numero " << *dir_numero << " es par " << endl;
-		cout << "Posicion " << dir_numero << endl;
-	}
-	else {
-		cout << "El numero " << *dir_numero << " es impar " << endl;
-		cout << "Posicion " << dir_numero << endl;
-	}
-
-	_getch();
-	return 0;
-```
-
-|Numeration| File                    | Link |    Code       | Version      | Estado     | Atras |
-|:--------:|----------------------------|:-----------:|:-----------:|:-----------:|:-----------:|:-----------:|
-| 060      |[Punteros](https://github.com/brian-emarquez/C-Plus-Plus-Course/tree/master/Puntero)          |      ✔️     |  yes | yes | ✔️ | [⬅️Atras](#Funciones) |
-| 061      |[Punteros - Numero Par e Impar](https://github.com/brian-emarquez/C-Plus-Plus-Course/tree/master/Puntero%20-%20Numero%20Par%20e%20Impar)          |      ✔️     |  yes | yes | ✔️ | [⬅️Atras](#Funciones) |
-
-
----
-
-## Doc
-### Licencias
-
-|Numeration| File                 | Link |    Home   |  Code       | Version      | Estado     |
-|:--------:|:---------------------:|:-----------:|:-----------:|:-----------:|:-----------:|:-----------:|
-| A1 | [Licencias](https://github.com/brian-emarquez/C-Plus-Plus-Course/tree/master/Licencias)          |      ✔️     |  [⬅️Atras](#Doc) | yes | yes | ✔️ |
-
-## Paradigmas de Programacion
-
-|Numeration| File                 | Link |    Home   |  Code       | Version      | Estado     |
-|:--------:|:---------------------:|:-----------:|:-----------:|:-----------:|:-----------:|:-----------:|
-| A2 | [Paradigmas de Programacion](https://github.com/brian-emarquez/C-Plus-Plus-Course/tree/master/Paradigmas%20de%20Programacion)          |      ✔️     |  [⬅️Atras](#Doc) | yes | yes | ✔️ |
-
-## Cambio del Estandar C++ VS
-
-|Numeration| File                  | Link        |    Home   |  Code         | Version     | Estado      |
-|:--------:|:---------------------:|:-----------:|:-----------:|:-----------:|:-----------:|:-----------:|
-| A3 | [Cambio del Estandar C++ VS](https://github.com/brian-emarquez/C-Plus-Plus-Course/tree/master/CambiarEstandar)          |      ✔️     |  [⬅️Atras](#Doc) | yes | yes | ✔️ |
-
----
-
-## SQL Server
-
-Microsoft SQL Server es un sistema de gestión de base de datos relacional, desarrollado por la empresa Microsoft.
-
-El lenguaje de desarrollo utilizado (por línea de comandos o mediante la interfaz gráfica de Management Studio) es Transact-SQL (TSQL), una implementación del estándar ANSI del lenguaje SQL, utilizado para manipular y recuperar datos (DML), crear tablas y definir relaciones entre ellas (DDL).
-
-Dentro de los competidores más destacados de SQL Server están: Oracle, MariaDB, MySQL, PostgreSQL. SQL Server ha estado tradicionalmente disponible solo para sistemas operativos Windows de Microsoft, pero desde 2016 está disponible para GNU/Linux,2​3​ y a partir de 2017 para Docker también.
-
-<a href="https://github.com/brian-emarquez/Learning-Microsoft-SQL-SERVER">SQL Server Repository</a>.
-
----
-
-## C Sharp Training
-
-<table align="center">
-  <tr>
-    <td align="center" style="padding=0;width=50%;">
-      <img align="center" style="padding=0;" src="./images/CsharpLogo.png" />
-      <p>Es un lenguaje de programación multiparadigma desarrollado y estandarizado por la empresa Microsoft como parte de su plataforma .NET, que después fue aprobado como un estándar por la ECMA (ECMA-334) e ISO (ISO/IEC 23270). C# es uno de los lenguajes de programación diseñados para la infraestructura de lenguaje común.</p>
-    </td>
-  </tr>
-</table>
-
-
-<a href="https://github.com/brian-emarquez/C-Sharp-Training">C# Training Repository Course Programming in Visual C#</a>.
-
----
-
-## Spotify
-
-🎵 Music C++ [List on Spotify 🎤](https://open.spotify.com/playlist/5WeJBsezZBzGxr3bI0k68e?si=-ZU7O8zrSp-7hQolKhZF4A)
-
----
-
-## Books
-
-<table>
-
-  <tr>
-      <td>Server</td>
-      <td>Name</td>
-      <td>Authors</td>
-      <td>Edition</td>
-      <td>ISBN</td>
-      <td>Link</td>
-  </tr>
-
-  <tr>
-      <td>OneDrive</td>
-      <td>C++ Como Programar</td>
-      <td>Paul Deitel, Harvel Deitel</td>
-      <td>Novena Edicion</td>
-      <td>978-607-32-2739-1</td>
-      <td><a href="https://ucsmedu-my.sharepoint.com/:b:/g/personal/47092136_ucsm_edu_pe/EXKi9XKsMCZJjUeL-oii1B8BnIbMBs7_svVrp3BW695R9Q?e=lEHT6G">C++ Como Programar</a></td>
-  </tr>
-
-</table>
-
-<!--## Setup 
-_Link de Descarga_<!--📦 [Install .EXE ](https://raw.githubusercontent.com/C-Plus-Plus-Course/Instalador/master/Instalador.msi) Graphic Basic Calculator.<br>
-📦 [Install .EXE ](https://raw.githubusercontent.com/BrianMarquez3/C-Plus-Plus-Course/master/Instalador/GraphicBasicCalculadora.rar) Graphic Basic Calculator.<br>-->
-
----
-
-## Paypal
-
-🩸 Hacer una donación [PAYPAL](https://www.paypal.com/donate?hosted_button_id=98U3T62494H9Y) 🍵
-
-
----
-
-## Creador del Material Didactico
-
-[ Aprende Programación en C++ Básico - Intermedio - Avanzado | Alejandro Miguel Taboada](https://www.udemy.com/course/resolviendo-problemas-con-c/)
-
-![c++](./images/c++course.png)
-
----
-
-## Indice TIOBE
-
-<p>El índice de la comunidad de programación TIOBE es un indicador de la popularidad de los lenguajes de programación. 
-El índice se actualiza una vez al mes. Las calificaciones se basan en la cantidad de ingenieros calificados en todo el mundo, 
-cursos y proveedores externos. Los motores de búsqueda populares como Google, Bing, Yahoo !, Wikipedia, Amazon, YouTube y 
-Baidu se utilizan para calcular las calificaciones. 
-Es importante tener en cuenta que el índice TIOBE no se trata del mejor lenguaje de 
-programación o del lenguaje en el que se han escrito la mayoría de las líneas de código .</p>
-
-[Indice TIOBE](https://www.tiobe.com/tiobe-index/)
-
----
-
- <table align="center">
-    <tr>
-      <td colspan="3">A</td>
-        <td>B</td>
-      </tr>
-      <tr>
-        <td>C</td>
-      <td colspan="2"><img align="center" style="padding=0;" src="./images/fractal.gif" /></td>
-        <td>E</td>
-      </tr>
-      <tr>
-      <td colspan="3">F</td>
-        <td>G</td>
-    </tr>
-</table>
+Publicado por [Brian Marquez](https://github.com/brian-emarquez) bajo la [licencia MIT](LICENSE).

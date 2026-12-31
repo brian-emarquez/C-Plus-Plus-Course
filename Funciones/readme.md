@@ -1,6 +1,6 @@
 ## Funciones
 
-Las funciones son un conjunto de procedimiento encapsulados en un bloque, usualmente reciben par醡etros, cuyos valores utilizan para efectuar operaciones y adicionalmente retornan un valor. Esta definici髇 proviene de la definici髇 de funci髇 matem醫ica la cual posee un dominio y un rango, es decir un conjunto de valores que puede tomar y un conjunto de valores que puede retornar luego de cualquier operaci髇.
+Las funciones son un conjunto de procedimiento encapsulados en un bloque, usualmente reciben par谩metros, cuyos valores utilizan para efectuar operaciones y adicionalmente retornan un valor. Esta definici贸n proviene de la definici贸n de funci贸n matem谩tica la cual posee un dominio y un rango, es decir un conjunto de valores que puede tomar y un conjunto de valores que puede retornar luego de cualquier operaci贸n.
 
 ## Ejemplo
 
@@ -11,7 +11,7 @@ int sum(int a, int b)
 }
 ```
 
-<p> e puede invocar la funci髇 o llamarla desde cualquier n鷐ero de lugares del programa. Los valores que se pasan a la funci髇 son los argumentos, cuyos tipos deben ser compatibles con los tipos de par醡etro de la definici髇 de funci髇. </p>
+<p> e puede invocar la funci贸n o llamarla desde cualquier n煤mero de lugares del programa. Los valores que se pasan a la funci贸n son los argumentos, cuyos tipos deben ser compatibles con los tipos de par谩metro de la definici贸n de funci贸n. </p>
 
 ```c++
 int main()
